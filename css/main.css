@@ -1,0 +1,12 @@
+:root{
+    --primary-color: white;
+    --text-color:black;
+}
+.dark-mode{
+    --primary-color:black;
+    --text-color:white;
+}
+body{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+}
