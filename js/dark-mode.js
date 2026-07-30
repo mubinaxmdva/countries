@@ -10,5 +10,5 @@ mode.addEventListener('click', ()=>{
 })
 
 if (localStorage.getItem('mode')=='dark') {
-    body.classList.add('dark-mode')
+    body.classList.add('dark-mode');
 } 
